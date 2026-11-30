@@ -25,7 +25,7 @@ export default function About() {
             </div>
           </div>
           <div className="col-lg-5">
-            <Photo image={about.portrait} ratio="1x1" sizes="(min-width: 992px) 40vw, 100vw" eager />
+            <Photo image={about.portrait} sizes="(min-width: 992px) 40vw, 100vw" eager />
           </div>
         </div>
       </div>

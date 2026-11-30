@@ -57,14 +57,12 @@ export default function Home() {
           {previews.cards.map((card) => (
             <div key={card.title} className="col-md-4">
               <article className="card h-100 overflow-hidden">
-                <div className="ratio ratio-4x3">
-                  <img
-                    src={imageUrls(card.image.src).small}
-                    alt={card.image.alt}
-                    className="object-fit-cover"
-                    loading="lazy"
-                  />
-                </div>
+                <img
+                  src={imageUrls(card.image.src).small}
+                  alt={card.image.alt}
+                  className="card-img-top"
+                  loading="lazy"
+                />
                 <div className="card-body p-4">
                   <h3 className="h4">
                     <Link to={card.path} className="stretched-link link-body-emphasis text-decoration-none">
