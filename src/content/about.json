@@ -1,0 +1,123 @@
+{
+  "meta": {
+    "title": "About | Fun Gal Hay",
+    "description": "Dr. Haley Burrill is an ecologist, microbiologist, and mycologist with a PhD from the University of Kansas, now teaching and consulting in Eugene, Oregon."
+  },
+  "heading": "About Haley",
+  "portrait": {
+    "src": "haley-laughing-in-forest-with-mushrooms-on-colorful-log.jpg",
+    "alt": "Haley laughing in the forest beside a log covered in colorful mushrooms"
+  },
+  "bio": [
+    "Haley is an ecologist, microbiologist, and mycologist (in addition to many other things). She went to UC Santa Cruz for her bachelors in Plant Science, where she did undergraduate research on \"Sudden oak death\" pathogen Phytophthora ramorum with Dr. Greg Gilbert in the mixed evergreen forest. She spent a year in Utah and Nevada working as a conservation field technician and botany technician before starting graduate school at the University of Kansas.",
+    "She received her masters in 2020 and stayed to earn her PhD in 2023. At KU she studied the plant microbiome, below ground in the soil and roots as well as above ground on the leaves. She found evidence for the role of native plant pathogens in mediating plant community diversity and promoting biodiversity. During this time, she was also co-president of the KU Community Garden, which grew produce for students and local food banks.",
+    "After graduating in 2023 she moved to Eugene for a postdoctoral research position with Dr. Bitty Roy at UO, where she worked on the CliMush project. In fall 2024 Haley revived the UO Mycology course and lab, having last been taught in 2021 by Dr. Jeff Stone. Since UO has not agreed to continue offering the course, Haley is seeking new ways to teach, sharing her knowledge and skillset.",
+    "In 2026 she held a postdoctoral position at Washington State University with Dr. Jana U'Ren, studying fungal endophytes in Alaskan plants and how fruit-plant microbiomes assemble."
+  ],
+  "closing": "These offerings are ever-evolving and Haley is open to inquiries that exceed the bounds of what is listed here at this time. Please reach out your mycelia to connect!",
+  "highlights": [
+    "7+ peer-reviewed publications, including in Nature Communications and New Phytologist",
+    "Research grant from The Nature Conservancy"
+  ],
+  "profileLinks": ["scholar", "linkedin"],
+  "educationHeading": "Education",
+  "education": [
+    {
+      "years": "2020–2023",
+      "title": "PhD, Ecology & Evolutionary Biology",
+      "organization": "University of Kansas",
+      "location": "Lawrence, KS"
+    },
+    {
+      "years": "2018–2020",
+      "title": "MA, Ecology & Evolutionary Biology",
+      "organization": "University of Kansas",
+      "location": "Lawrence, KS"
+    },
+    {
+      "years": "2013–2017",
+      "title": "BS, Plant Sciences",
+      "organization": "UC Santa Cruz",
+      "location": "Santa Cruz, CA"
+    }
+  ],
+  "experienceHeading": "Experience",
+  "experience": [
+    {
+      "years": "2026",
+      "title": "Postdoctoral researcher",
+      "organization": "Washington State University",
+      "location": "Pullman, WA",
+      "summary": "Studied fungi living inside Alaskan plants with Dr. Jana U'Ren."
+    },
+    {
+      "years": "2023–2026",
+      "title": "Postdoctoral researcher & mycology instructor",
+      "organization": "University of Oregon",
+      "location": "Eugene, OR",
+      "summary": "Worked on the CliMush project with Dr. Bitty Roy, revived the UO Mycology course in 2024, and helped document Lane County's mushrooms with the Cascade Mycological Society."
+    },
+    {
+      "years": "2018–2023",
+      "title": "Graduate researcher & teaching assistant",
+      "organization": "University of Kansas",
+      "location": "Lawrence, KS",
+      "summary": "Studied how soil and leaf microbes shape plant communities; co-president of the KU Community Garden."
+    },
+    {
+      "years": "2018",
+      "title": "Botany technician",
+      "organization": "Great Basin Institute",
+      "location": "Spring Mountains, NV",
+      "summary": "Surveyed rare plants and butterfly pollination."
+    },
+    {
+      "years": "2017",
+      "title": "Conservation crew member",
+      "organization": "Utah Conservation Corps",
+      "location": "Escalante, UT",
+      "summary": "Hands-on field conservation work."
+    },
+    {
+      "years": "2016–2017",
+      "title": "Research assistant & Natural Reserve crew lead",
+      "organization": "UC Santa Cruz",
+      "location": "Santa Cruz, CA",
+      "summary": "Researched Sudden Oak Death in the Gilbert Lab."
+    },
+    {
+      "years": "2014–2016",
+      "title": "Nursery assistant",
+      "organization": "UC Santa Cruz Arboretum",
+      "location": "Santa Cruz, CA",
+      "summary": "Propagated native plants."
+    }
+  ],
+  "galleryHeading": "In the field",
+  "gallery": [
+    {
+      "src": "haley-with-native-plant-photo-by-SarahWheelerofMckenzieRiverTrust.jpeg",
+      "alt": "Haley with a native plant",
+      "credit": "Photo by Sarah Wheeler, McKenzie River Trust"
+    },
+    { "src": "haley-with-purple-mushroom.jpg", "alt": "Haley holding a purple mushroom" },
+    { "src": "haley-in-field-taking-notes-1.jpeg", "alt": "Haley taking notes in the field" },
+    { "src": "haley-with-wild-carniverous-plants.jpg", "alt": "Haley with wild carnivorous plants" },
+    {
+      "src": "haley-taking-measurement-in-experiment.JPG",
+      "alt": "Haley taking a measurement in a field experiment"
+    },
+    {
+      "src": "haley-talking-about-pathogen-experiemnt-in-greenhouse-with-undergraduate-researchers.JPG",
+      "alt": "Haley explaining a plant pathogen experiment to undergraduate researchers in a greenhouse"
+    },
+    {
+      "src": "haley-on-stage-with-projector-presentation-on-praries.JPG",
+      "alt": "Haley presenting on prairies on stage"
+    },
+    { "src": "haley-in-field-taking-notes-2.jpeg", "alt": "Haley recording observations in the field" },
+    { "src": "haley-in-field-taking-notes-3.jpeg", "alt": "Haley writing field notes" }
+  ],
+  "teachersHeading": "Teachers & inspirations",
+  "teachersIntro": "People who have taught Haley, or whose work inspires her own."
+}

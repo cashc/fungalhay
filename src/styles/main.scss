@@ -1,0 +1,27 @@
+// Site stylesheet: points Bootstrap at the theme in _theme.scss, then loads Bootstrap.
+// Style pages with Bootstrap's own classes (spacing, colors, cards, ratio, etc.) instead of adding CSS here.
+
+@import "theme";
+
+$primary: $color-primary;
+$secondary: $color-secondary;
+$body-bg: $color-bg;
+$body-color: $color-text;
+$font-family-sans-serif: $font-body;
+$headings-font-family: $font-headings;
+$headings-font-weight: 600;
+$navbar-light-active-color: $color-primary;
+
+// Add the two accent colors as Bootstrap theme colors, so classes like
+// bg-accent, border-accent, bg-lilac, and border-lilac exist alongside bg-primary etc.
+@import "bootstrap/scss/functions";
+@import "bootstrap/scss/variables";
+$theme-colors: map-merge(
+  $theme-colors,
+  (
+    "accent": $color-accent-1,
+    "lilac": $color-accent-2,
+  )
+);
+
+@import "bootstrap/scss/bootstrap";

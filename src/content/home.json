@@ -1,0 +1,57 @@
+{
+  "meta": {
+    "title": "Fun Gal Hay | Dr. Haley Burrill",
+    "description": "Hands-on workshops about fungi, soil, and growing food, garden support, and knitwear repair from ecologist and mycologist Dr. Haley Burrill in Eugene, Oregon."
+  },
+  "hero": {
+    "image": {
+      "src": "haley-mushroom-fall-sunny-day.HEIC",
+      "alt": "Haley smiling and holding a mushroom on a sunny fall day"
+    },
+    "intro": "Dr. Haley Burrill is an ecologist, microbiologist, and mycologist based in Eugene, Oregon. After nearly a decade of research and university teaching, she now brings what she knows about fungi, soil, and growing things straight to her community through hands-on workshops, garden support, and more.",
+    "primaryButton": { "label": "Explore offerings", "path": "/offerings" },
+    "secondaryButton": { "label": "Book a free 30-minute call", "inquiry": "call" }
+  },
+  "previews": {
+    "heading": "What Haley offers",
+    "cards": [
+      {
+        "title": "Teaching & Workshops",
+        "text": "Hands-on classes and field trips on fungi and foraging, fermentation and microbes, and growing food from seed.",
+        "path": "/offerings#teaching",
+        "image": {
+          "src": "haley-and-student-on-mushroom-foray-helping-id-with-book-photo-by-DarrellofCMS-2.jpg",
+          "alt": "Haley helping a student identify a mushroom with a field guide",
+          "credit": "Photo by Darrell, Cascade Mycological Society"
+        }
+      },
+      {
+        "title": "Garden Support",
+        "text": "From a free intro call to monthly visits with hands-on instruction, support for growing a thriving garden.",
+        "path": "/offerings#garden",
+        "image": {
+          "src": "garden/haley-raised-beds-lana-garden.jpg",
+          "alt": "Haley building raised garden beds"
+        }
+      },
+      {
+        "title": "Knitwear Repair",
+        "text": "Careful, color-matched mending that gives new life to knits you thought were lost causes.",
+        "path": "/knitwear",
+        "image": {
+          "src": "knitting/grey-sweater-after.jpg",
+          "alt": "A grey sweater after repair"
+        }
+      }
+    ]
+  },
+  "featuredTestimonialId": "cms-student-1",
+  "eventsHeading": "Coming up",
+  "cta": {
+    "heading": "Have an idea? Let's talk.",
+    "text": "These offerings are ever-evolving, and Haley is open to inquiries beyond what's listed here.",
+    "buttonLabel": "Get in touch",
+    "path": "/contact",
+    "backgroundImage": "prairie-sunset.jpg"
+  }
+}

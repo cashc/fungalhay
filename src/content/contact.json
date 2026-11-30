@@ -1,0 +1,51 @@
+{
+  "meta": {
+    "title": "Contact | Fun Gal Hay",
+    "description": "Get in touch with Dr. Haley Burrill about workshops, garden support, knitwear repair, a free 30-minute call, or any other idea."
+  },
+  "heading": "Get in touch",
+  "intro": "Haley is open to all kinds of inquiries, including ones that go beyond what's listed here. Pick whichever fits best, and your email app will open with a short note started for you.",
+  "email": "haleymorganb@gmail.com",
+  "inquiries": [
+    {
+      "id": "teaching",
+      "label": "Teaching & workshops",
+      "description": "Book a class, lecture, workshop, or field trip for your group, school, or organization.",
+      "subject": "Teaching / workshop inquiry",
+      "body": ["Hi Haley, I'm interested in a workshop or class about…", "Group size, location, and timing:"]
+    },
+    {
+      "id": "garden",
+      "label": "Garden support",
+      "description": "Site consultations, garden visits, and ongoing monthly support.",
+      "subject": "Garden support inquiry",
+      "body": ["Hi Haley, here's a bit about my garden and what I'd like help with:", "Location:"]
+    },
+    {
+      "id": "call",
+      "label": "Free 30-minute call",
+      "description": "Chat about anything: fungi, gardens, science, or an idea you have. Longer meetings are paid, on a sliding scale depending on topic.",
+      "subject": "Free 30-minute call request",
+      "body": ["Hi Haley, I'd love to chat about…", "A few times that work for me:"]
+    },
+    {
+      "id": "knitwear",
+      "label": "Knitwear repair",
+      "description": "Holes, moth damage, worn elbows, unraveling hems. Send a photo and a description of the damage.",
+      "subject": "Knitwear repair inquiry",
+      "body": [
+        "Hi Haley, I have a knit piece that needs mending (photos attached!).",
+        "What it is and what's wrong:"
+      ]
+    },
+    {
+      "id": "other",
+      "label": "Something else",
+      "description": "Have an idea that doesn't fit a box? Haley would love to hear it.",
+      "subject": "Hello from fungalhay.com",
+      "body": ["Hi Haley, I have an idea I'd love to talk about:"]
+    }
+  ],
+  "profilesHeading": "Find Haley elsewhere",
+  "closing": "Please reach out your mycelia to connect!"
+}

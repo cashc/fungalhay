@@ -1,0 +1,151 @@
+{
+  "meta": {
+    "title": "Offerings | Fun Gal Hay",
+    "description": "Hands-on workshops on fungi, microbes, and growing food, plus garden consultation and support from Dr. Haley Burrill. Sliding-scale pricing."
+  },
+  "heading": "Offerings",
+  "intro": "Learning about the living world is better with your hands in the soil. Haley offers community-based teaching and garden support, and is always open to new ideas.",
+  "offerings": [
+    {
+      "id": "teaching",
+      "title": "Teaching & Workshops",
+      "tagline": "Hands-on, community-based learning",
+      "description": [
+        "Haley's workshops and courses are designed for curious people of all backgrounds. No science degree required. Expect real specimens, time outdoors, and plenty of room for questions.",
+        "She teaches classroom lectures, multi-session courses, and field trips and forays, and can tailor a class for your group, school, or organization."
+      ],
+      "topicsHeading": "Topics include",
+      "topics": [
+        "Fungi & foraging",
+        "Fermentation & microbes",
+        "Starting veggies from seed",
+        "Growing food",
+        "Using iNaturalist"
+      ],
+      "price": "$60–120 per workshop, depending on time and content",
+      "slidingScaleNote": "Payment is flexible, don't let financial barriers keep you from attending.",
+      "example": {
+        "heading": "A recent class",
+        "title": "The Science of Fungi",
+        "summary": "Two evening lectures and a morning field foray with the Cascade Mycological Society, November 2026.",
+        "details": [
+          "Lecture 1: What is a mushroom? Fruiting bodies, mycelium, spores, and how fungi reproduce",
+          "Lecture 2: Fungal ecology (mycorrhizae, pathogens, and decomposers), plus hands-on specimen exploration in small groups",
+          "Field trip: a guided foray near Eugene, exploring in buddy pairs and sharing finds at the end"
+        ],
+        "link": {
+          "label": "See the class listing",
+          "url": "https://cascademyco.org/2026/11/the-science-of-fungi-lectures-field-learning/"
+        }
+      },
+      "inquiry": "teaching",
+      "buttonLabel": "Ask about a workshop",
+      "testimonialContext": "teaching",
+      "profileLinks": ["inaturalist"],
+      "featureImage": {
+        "src": "haley-helping-student-with-basked-id-mushrooms-in-forest.jpeg",
+        "alt": "Haley helping a student identify mushrooms from a basket in the forest"
+      },
+      "gallery": [
+        {
+          "src": "haley-and-student-on-mushroom-foray-helping-id-with-book-photo-by-DarrellofCMS-1.jpeg",
+          "alt": "Haley and a student identifying a mushroom with a field guide on a foray",
+          "credit": "Photo by Darrell, Cascade Mycological Society"
+        },
+        {
+          "src": "haley-and-student-on-mushroom-foray-helping-id-with-book-photo-by-DarrellofCMS-3.jpg",
+          "alt": "Haley pointing out mushroom features to a student on a foray",
+          "credit": "Photo by Darrell, Cascade Mycological Society"
+        },
+        {
+          "src": "haley-lecturing-projector-filled-seat-audience.jpg",
+          "alt": "Haley lecturing to a full room"
+        },
+        {
+          "src": "haley-teaching-field-ecology-course.jpg",
+          "alt": "Haley teaching a field ecology course outdoors"
+        },
+        {
+          "src": "haley-teaching-children-in-class.jpg",
+          "alt": "Haley teaching a class of children"
+        },
+        {
+          "src": "haley-helping-elementary-school-students-at-native-plant-restoration-along-the-Kaw-river.JPG",
+          "alt": "Haley helping elementary school students plant native plants along the Kaw River"
+        }
+      ]
+    },
+    {
+      "id": "garden",
+      "title": "Garden Support",
+      "tagline": "Maintenance, consultation, and hands-on guidance",
+      "description": [
+        "Whether you're starting your first raised bed or troubleshooting a garden that's struggling, Haley brings a scientist's understanding of soil, plants, and microbes, and a gardener's practical know-how.",
+        "Visits include instruction, so you learn as your garden grows."
+      ],
+      "price": "$50–200",
+      "tiers": [
+        { "name": "Intro consultation", "details": "30-minute phone or video call", "price": "Free" },
+        { "name": "Extended consultation", "details": "1-hour visit", "price": "$50" },
+        {
+          "name": "Monthly support",
+          "details": "1×/month, 1–2 hour visit including instruction*",
+          "price": "$150–200"
+        }
+      ],
+      "tiersFootnote": "*Includes access to start-veggies-from-seed workshops.",
+      "inquiry": "garden",
+      "buttonLabel": "Ask about garden support",
+      "testimonialContext": "garden",
+      "featureImage": {
+        "src": "garden/haley-raised-beds-lana-garden-with-trench-for-bamboo-1.jpg",
+        "alt": "Haley working on raised garden beds next to a trench for bamboo control"
+      },
+      "gallery": [
+        { "src": "garden/bare-raised-beds-1.jpg", "alt": "Newly built raised beds before planting" },
+        { "src": "garden/bare-raised-beds-with-mulch.jpg", "alt": "Raised beds with fresh mulch paths" },
+        {
+          "src": "garden/haley-raised-beds-lana-garden-with-trench-for-bamboo-2.jpg",
+          "alt": "Haley digging a trench beside raised beds"
+        }
+      ],
+      "story": {
+        "heading": "From the KU Community Garden",
+        "text": "As co-president of the University of Kansas Community Garden, Haley helped grow produce for students and local food banks.",
+        "images": [
+          {
+            "src": "garden/haley-planting-at-KU-comm-garden.JPG",
+            "alt": "Haley planting at the KU Community Garden"
+          },
+          {
+            "src": "garden/carrots-radish-onion-harvest-from-KU-community-garden.jpg",
+            "alt": "A harvest of carrots, radishes, and onions"
+          },
+          { "src": "garden/radish-harvest-KU-comm-garden-1.JPG", "alt": "Freshly harvested radishes" },
+          {
+            "src": "garden/radish-harvest-KU-comm-garden-2.JPG",
+            "alt": "A bundle of radishes from the community garden"
+          }
+        ]
+      }
+    },
+    {
+      "id": "yoga",
+      "title": "Yoga",
+      "tagline": "Coming soon",
+      "description": [
+        "Haley is completing her 200-hour yoga teacher training. Details on classes are coming soon."
+      ],
+      "inquiry": "other",
+      "buttonLabel": "Ask about yoga",
+      "testimonialContext": "yoga",
+      "hidden": true
+    }
+  ],
+  "additionalServices": {
+    "heading": "Additional services",
+    "text": "Haley also mends knitwear: matching colors and giving new life to sweaters and other knits thought to be lost causes.",
+    "buttonLabel": "See knitwear repair",
+    "path": "/knitwear"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "title": "Events | Fun Gal Hay",
+    "description": "Upcoming workshops, classes, and field trips with Dr. Haley Burrill in and around Eugene, Oregon."
+  },
+  "heading": "Events",
+  "intro": "Upcoming workshops, classes, and field trips. Payment is always flexible.",
+  "upcomingHeading": "Upcoming",
+  "pastHeading": "Past events",
+  "emptyMessage": "No events are scheduled right now. New classes are in the works! Want one for your group, or want to hear when the next one is announced?",
+  "emptyButtonLabel": "Get in touch",
+  "emptyInquiry": "teaching",
+  "events": [
+    {
+      "id": "science-of-fungi-2026",
+      "title": "The Science of Fungi: Lectures & Field Learning",
+      "summary": "Two evening lectures introducing the fungal kingdom, followed by a guided field foray near Eugene.",
+      "sessions": [
+        {
+          "date": "2026-11-05",
+          "start": "18:00",
+          "end": "20:00",
+          "label": "Lecture 1: Introduction to the Fungal Kingdom",
+          "location": "Lane Community College"
+        },
+        {
+          "date": "2026-11-12",
+          "start": "18:00",
+          "end": "20:00",
+          "label": "Lecture 2: Fungal Ecology",
+          "location": "Lane Community College"
+        },
+        {
+          "date": "2026-11-14",
+          "start": "09:00",
+          "end": "12:00",
+          "label": "Field trip",
+          "location": "Near Eugene"
+        }
+      ],
+      "location": "Eugene, OR",
+      "host": "Cascade Mycological Society",
+      "price": "$60 for both lectures and the field trip",
+      "capacity": "12 participants",
+      "audience": "Adults",
+      "registrationUrl": "https://cascademyco.org/2026/11/the-science-of-fungi-lectures-field-learning/",
+      "image": {
+        "src": "haley-and-student-on-mushroom-foray-helping-id-with-book-photo-by-DarrellofCMS-1.jpeg",
+        "alt": "Haley and a student identifying a mushroom on a foray",
+        "credit": "Photo by Darrell, Cascade Mycological Society"
+      }
+    }
+  ]
+}

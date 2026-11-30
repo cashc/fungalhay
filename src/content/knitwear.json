@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "title": "Knitwear Repair | Fun Gal Hay",
+    "description": "Color-matched knitwear mending by Haley Burrill in Eugene, Oregon. Giving new life to sweaters and knits thought to be lost causes."
+  },
+  "heading": "Knitwear Repair",
+  "tagline": "Giving new life to lost causes",
+  "description": [
+    "Haley specializes in mending knitwear: holes, worn spots, and damage that might seem like the end of a favorite piece.",
+    "She takes care to find yarn colors that match, so repairs blend in (or stand out beautifully, if you'd prefer)."
+  ],
+  "price": "$40–80",
+  "priceNote": "Pricing depends on the extent of the repair and the price of yarn needed to match the knit.",
+  "inquiry": "knitwear",
+  "buttonLabel": "Ask about a repair",
+  "profileLinks": ["ravelry"],
+  "beforeAfterHeading": "Before & after",
+  "beforeAfter": [
+    {
+      "title": "Grey sweater",
+      "before": {
+        "src": "knitting/grey-sweater-before.jpg",
+        "alt": "Grey sweater with damage before repair"
+      },
+      "after": { "src": "knitting/grey-sweater-after.jpg", "alt": "Grey sweater after repair" }
+    }
+  ],
+  "galleryHeading": "From Haley's needles",
+  "gallery": [
+    { "src": "knitting/red-sweater-in-progress.jpg", "alt": "A red sweater in progress on the needles" },
+    { "src": "knitting/red-sweater-finished.jpg", "alt": "A finished red hand-knit sweater" }
+  ],
+  "testimonialsHeading": "Kind words"
+}

@@ -1,0 +1,47 @@
+// =============================================================================
+// THEME — edit this file to change the site's colors and fonts.
+// main.scss passes these to Bootstrap, so every Bootstrap class picks them up.
+// =============================================================================
+
+// -----------------------------------------------------------------------------
+// Palette A: Forest Floor (ACTIVE) — green-led, grounded
+// -----------------------------------------------------------------------------
+$color-primary: #4f6b3a; // moss green — buttons, links (bg-primary, text-primary…)
+$color-secondary: #6b4a35; // bark brown (bg-secondary, text-secondary…)
+$color-accent-1: #d99a9e; // mushroom pink (bg-accent, border-accent…) — decorative only
+$color-accent-2: #8e7ba6; // lilac (bg-lilac, border-lilac…) — decorative only
+$color-bg: #f7f1e8; // cream — page background
+$color-text: #2e2a24; // soil — body text
+
+// To switch palettes, comment out the six lines above and un-comment one block below.
+
+// -----------------------------------------------------------------------------
+// Palette B: Wild Mushroom — purple-led, a little more whimsical
+// -----------------------------------------------------------------------------
+// $color-primary: #6e4a7e; // plum
+// $color-secondary: #3f5e4a; // cedar green
+// $color-accent-1: #a0673f; // clay / chanterelle brown
+// $color-accent-2: #e3b5b8; // rose pink
+// $color-bg: #f5efe6; // oat
+// $color-text: #2b2530; // deep aubergine
+
+// -----------------------------------------------------------------------------
+// Palette C: Twilight Meadow — pink-led, soft and warm
+// -----------------------------------------------------------------------------
+// $color-primary: #9e5a66; // dusty rose (deepened so white text stays readable)
+// $color-secondary: #2f4f3a; // fern green
+// $color-accent-1: #5a3e36; // cocoa brown
+// $color-accent-2: #a08cb8; // heather purple
+// $color-bg: #eef1e8; // pale sage
+// $color-text: #2a2826; // charcoal brown
+
+// -----------------------------------------------------------------------------
+// Fonts (loaded from Google Fonts in index.html)
+// -----------------------------------------------------------------------------
+$font-headings: "Fraunces", Georgia, serif;
+$font-body:
+  "Nunito Sans",
+  system-ui,
+  -apple-system,
+  "Segoe UI",
+  sans-serif;

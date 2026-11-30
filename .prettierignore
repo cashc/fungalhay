@@ -1,0 +1,6 @@
+dist
+public/images
+original-images
+temp
+package-lock.json
+.claude

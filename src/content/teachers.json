@@ -1,0 +1,11 @@
+{
+  "teachers": [
+    {
+      "name": "Joanna Macy",
+      "description": "description coming soon.",
+      "location": "Berkeley, CA",
+      "link": "https://www.joannamacy.net",
+      "quote": "Walk boldly through your life with an open, broken heart."
+    }
+  ]
+}

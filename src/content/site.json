@@ -1,0 +1,39 @@
+{
+  "title": "Fun Gal Hay",
+  "fullTitle": "Fun Gal Hay | Dr. Haley Burrill",
+  "name": "Dr. Haley Burrill",
+  "subtitle": "Education, Consulting, connecting ecology with community",
+  "location": "Eugene, Oregon",
+  "nav": [
+    { "label": "Home", "path": "/" },
+    { "label": "Offerings", "path": "/offerings" },
+    { "label": "Events", "path": "/events" },
+    { "label": "About", "path": "/about" },
+    { "label": "Contact", "path": "/contact" }
+  ],
+  "slidingScaleNote": "Payment is flexible, don't let financial barriers keep you from reaching out.",
+  "profileLinks": [
+    {
+      "id": "inaturalist",
+      "label": "iNaturalist",
+      "url": "https://www.inaturalist.org/observations?place_id=any&user_id=haleyburrill&verifiable=any"
+    },
+    {
+      "id": "scholar",
+      "label": "Google Scholar",
+      "url": "https://scholar.google.com/citations?user=o6m-g4kAAAAJ&hl=en&oi=ao"
+    },
+    {
+      "id": "linkedin",
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/haley-burrill-059b0313b/"
+    },
+    { "id": "github", "label": "GitHub", "url": "https://github.com/hburrill" },
+    {
+      "id": "ravelry",
+      "label": "Ravelry",
+      "url": "https://www.ravelry.com/people/hayfungflowers"
+    }
+  ],
+  "footerNote": "Please reach out your mycelia to connect!"
+}

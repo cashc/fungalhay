@@ -1,0 +1,36 @@
+{
+  "testimonials": [
+    {
+      "id": "cms-student-1",
+      "context": "teaching",
+      "quote": "Dr. Haley's passion for science is infectious! It felt really good to be back in a classroom setting with a teacher who cares so much. I learned a lot in a very short time about fungi and the processes that allow them to exist. I'm seeing the world with more awe and wonder thanks to this course!",
+      "attribution": "Student",
+      "detail": "The Science of Fungi, Cascade Mycological Society"
+    },
+    {
+      "id": "cms-student-2",
+      "context": "teaching",
+      "quote": "This class was very detailed and contained very specific scientific information. It was extremely informative and interesting.",
+      "attribution": "Student",
+      "detail": "The Science of Fungi, Cascade Mycological Society"
+    },
+    {
+      "id": "lana",
+      "context": "garden",
+      "quote": "Quote coming soon.",
+      "attribution": "Lana"
+    },
+    {
+      "id": "tc",
+      "context": "knitting",
+      "quote": "Quote coming soon.",
+      "attribution": "Tc"
+    },
+    {
+      "id": "natalie",
+      "context": "knitting",
+      "quote": "Quote coming soon.",
+      "attribution": "Natalie"
+    }
+  ]
+}
