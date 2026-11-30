@@ -121,11 +121,7 @@
             "src": "garden/carrots-radish-onion-harvest-from-KU-community-garden.jpg",
             "alt": "A harvest of carrots, radishes, and onions"
           },
-          { "src": "garden/radish-harvest-KU-comm-garden-1.JPG", "alt": "Freshly harvested radishes" },
-          {
-            "src": "garden/radish-harvest-KU-comm-garden-2.JPG",
-            "alt": "A bundle of radishes from the community garden"
-          }
+          { "src": "garden/radish-harvest-KU-comm-garden-1.JPG", "alt": "Freshly harvested radishes" }
         ]
       }
     },
