@@ -27,9 +27,9 @@ export default function TeacherCard({ teacher }: { teacher: Teacher }) {
           </blockquote>
         )}
         {teacher.description && <p>{teacher.description}</p>}
-        <a href={teacher.link} target="_blank" rel="noreferrer" className="fw-semibold">
+        {teacher.link && <a href={teacher.link} target="_blank" rel="noreferrer" className="fw-semibold">
           Learn more ↗
-        </a>
+        </a>}
       </div>
     </article>
   );
