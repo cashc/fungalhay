@@ -185,8 +185,8 @@ export interface AboutContent {
 export interface Teacher {
   name: string;
   description: string;
-  location: string;
-  link: string;
+  location?: string;
+  link?: string;
   quote?: string;
   image?: Image;
   hidden?: boolean;

@@ -18,7 +18,7 @@ export default function TeacherCard({ teacher }: { teacher: Teacher }) {
           )}
           <div>
             <h3 className="h5 mb-0">{teacher.name}</h3>
-            <div className="small text-body-secondary">{teacher.location}</div>
+            {teacher.location && <div className="small text-body-secondary">{teacher.location}</div>}
           </div>
         </div>
         {teacher.quote && (
@@ -27,9 +27,11 @@ export default function TeacherCard({ teacher }: { teacher: Teacher }) {
           </blockquote>
         )}
         {teacher.description && <p>{teacher.description}</p>}
-        {teacher.link && <a href={teacher.link} target="_blank" rel="noreferrer" className="fw-semibold">
-          Learn more ↗
-        </a>}
+        {teacher.link && (
+          <a href={teacher.link} target="_blank" rel="noreferrer" className="fw-semibold">
+            Learn more ↗
+          </a>
+        )}
       </div>
     </article>
   );
